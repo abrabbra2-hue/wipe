@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin>
+    <uses-policies>
+        <!-- Lets the app see failed unlock attempts -->
+        <watch-login />
+        <!-- Lets Android factory-reset the phone when the limit is hit -->
+        <wipe-data />
+        <!-- Lets the app lock the screen instantly (for testing) -->
+        <force-lock />
+    </uses-policies>
+</device-admin>
